@@ -30,9 +30,24 @@ export default function Footer() {
 
                     <div className="footer-contact-details">
                         <h4>FactorLab India Pvt Ltd</h4>
-                        <div className="contact-line"><MapPin size={16} className="contact-icon" /> First Floor, Co Karma, Mahaveer Radiance, Madhapur Jubilee Hills Road No 36, Hyderabad, Telangana 500033</div>
-                        <div className="contact-line"><Phone size={16} className="contact-icon" /> 9353173523</div>
-                        <div className="contact-line"><Mail size={16} className="contact-icon" /> research@factorlab.in</div>
+                        <div className="contact-line">
+                            <MapPin size={16} className="contact-icon" />
+                            <a href="https://maps.app.goo.gl/8c4areX8FUzma4XL8" target="_blank" rel="noreferrer" style={{ textDecoration: 'none', color: 'inherit' }}>
+                                First Floor, Co Karma, Mahaveer Radiance, Madhapur Jubilee Hills Road No 36, Hyderabad, Telangana 500033
+                            </a>
+                        </div>
+                        <div className="contact-line">
+                            <Phone size={16} className="contact-icon" />
+                            <a href="tel:+918977794436" style={{ textDecoration: 'none', color: 'inherit' }}>
+                                +91 89777 94436
+                            </a>
+                        </div>
+                        <div className="contact-line">
+                            <Mail size={16} className="contact-icon" />
+                            <a href="mailto:research@factorlab.in" style={{ textDecoration: 'none', color: 'inherit' }}>
+                                research@factorlab.in
+                            </a>
+                        </div>
                         <div className="contact-line" style={{ marginTop: '0.5rem', fontSize: '0.85rem', opacity: 0.8 }}>CIN: U66190TS2025PTC196480</div>
                     </div>
 
