@@ -140,6 +140,16 @@ h2 {
   letter-spacing: -0.01em;
 }
 
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
 h3 {
   font-size: 1.75rem;
 }
@@ -162,6 +172,12 @@ button {
   max-width: var(--spacing-container);
   margin: 0 auto;
   padding: 0 var(--spacing-padding);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.25rem;
+  }
 }
 
 .text-primary {
